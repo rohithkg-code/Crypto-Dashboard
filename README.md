@@ -83,8 +83,8 @@ src/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/crypto-dashboard.git
-cd crypto-dashboard
+git clone https://github.com/rohithkg-code/Crypto-Dashboard.git
+cd Crypto-Dashboard
 
 # Install dependencies
 npm install
