@@ -2,7 +2,7 @@
 
 > A professional, real-time cryptocurrency price tracking dashboard built with **React + Vite**, powered by the **CoinGecko API** and **Recharts**.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify)](https://your-demo-url.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify)](https://steady-madeleine-09e188.netlify.app/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev)
 [![Recharts](https://img.shields.io/badge/Recharts-2-22B5BF?style=for-the-badge)](https://recharts.org)
